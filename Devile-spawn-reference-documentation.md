@@ -1,7 +1,7 @@
 # Devile Default Population:
 
 ## Specialities - oddities from other custom implementations ##
-<code>
+`
               "Role": 9,
               "Difficulty": 3,
               "Enemy": 36,
@@ -15,8 +15,7 @@
               "Cost": 1.0,
               "Weight": 1.0,
               "Comment": "Baby for breeder spawns"
-
-</code>
+`
 
 ## Normal enemies
 Diff between 100 and 149
