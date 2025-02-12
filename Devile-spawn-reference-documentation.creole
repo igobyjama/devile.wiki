@@ -52,3 +52,12 @@ Diff between 100 and 149
 "Weight": 1.0,
 "Comment": "Diff 100 - group randomized big striker"
 }}}
+
+{{{
+"Role": 0,
+"Difficulty": 101,
+"Enemy": 28,
+"Cost": 1.0,
+"Weight": 1.0,
+"Comment": "Diff 101 - 1 x ensured giant striker spawn"
+}}}
