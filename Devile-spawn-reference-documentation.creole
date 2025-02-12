@@ -20,7 +20,7 @@
 "Comment": "Baby for breeder spawns"
 }}}
 
-## Normal enemies
+**** Normal enemies
 Diff between 100 and 149
 
 {{{
