@@ -1,5 +1,7 @@
 DEVILE MOD Default population
 
+- Default population will be used in most Devile mod expeditions but there will be exceptions
+
 ** Specialities - oddities from other custom implementations (DEFAULTS)
 
 {{{
