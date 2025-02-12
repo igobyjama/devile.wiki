@@ -6,8 +6,8 @@
               "Enemy": 36,
               "Cost": 10.0,
               "Weight": 1.0,
-              "Comment": "breederHibernate"
-
+              "Comment": "breederHibernate" `
+`
               "Role": 8,
               "Difficulty": 0,
               "Enemy": 38,
