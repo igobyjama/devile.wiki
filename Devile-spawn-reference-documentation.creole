@@ -4,6 +4,7 @@ DEVILE MOD Default population
 
 ** Specialities - oddities from other custom implementations (DEFAULTS)
 
+Hibernate breeder, not been able to set spawn with other difficulties for unkown reason, so set with the game default.
 {{{
 "Role": 9,
 "Difficulty": 3,
@@ -13,6 +14,7 @@ DEVILE MOD Default population
 "Comment": "breederHibernate"
 }}}
 
+Babies for hibernate breeder spawn, game references this on a breeder birth event.
 {{{
 "Role": 8,
 "Difficulty": 0,
