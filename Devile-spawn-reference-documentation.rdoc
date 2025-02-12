@@ -7,7 +7,7 @@ Diff 3, Role 9 - Hibernate breeder`
 ## Normal enemies
 Diff between 100 and 149
 
->             
+(({
 {
               "Role": 0,
               "Difficulty": 100,
@@ -32,6 +32,8 @@ Diff between 100 and 149
               "Weight": 1.0,
               "Comment": "Diff 100 - group randomized big striker" 
             },
+}))
+
 
 
 
