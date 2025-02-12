@@ -1,8 +1,7 @@
 # Devile Default Population:
 
 ## Specialities - oddities from other custom implementations ##
-`
-              "Role": 9,
+`             "Role": 9,
               "Difficulty": 3,
               "Enemy": 36,
               "Cost": 10.0,
