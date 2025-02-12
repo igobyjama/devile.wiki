@@ -1,19 +1,20 @@
 # Devile Default Population:
 
 ## Specialities - oddities from other custom implementations ##
-`             "Role": 9,
-              "Difficulty": 3,
-              "Enemy": 36,
-              "Cost": 10.0,
-              "Weight": 1.0,
-              "Comment": "breederHibernate" `
-`
-              "Role": 8,
-              "Difficulty": 0,
-              "Enemy": 38,
-              "Cost": 1.0,
-              "Weight": 1.0,
-              "Comment": "Baby for breeder spawns"
+`             
+"Role": 9,
+"Difficulty": 3,
+"Enemy": 36,
+"Cost": 10.0,
+"Weight": 1.0,
+"Comment": "breederHibernate"
+
+"Role": 8,
+"Difficulty": 0,
+"Enemy": 38,
+"Cost": 1.0,
+"Weight": 1.0,
+"Comment": "Baby for breeder spawns"
 `
 
 ## Normal enemies
