@@ -1,4 +1,4 @@
-* Devile Default Population:
+DEVILE MOD Default population
 
 ** Specialities - oddities from other custom implementations (DEFAULTS)
 
