@@ -1,7 +1,7 @@
 # Devile Default Population:
 
 ## Specialities - oddities from other custom implementations ##
-<pre><code>
+`
 "Role": 9,
 "Difficulty": 3,
 "Enemy": 36,
@@ -16,7 +16,7 @@
 "Weight": 1.0,
 "Comment": "Baby for breeder spawns"
 
-</code></pre>
+`
 
 
 
