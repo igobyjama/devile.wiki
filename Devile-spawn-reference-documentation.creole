@@ -28,7 +28,7 @@ Babies for hibernate breeder spawn, game references this on a breeder birth even
 
 Diff between 100 and 149
 
-// DIFF 100 should be used to randomize enemy spawns.
+// DIFF 100 - Should be used to randomize enemy spawns.
 
 {{{
 "Role": 0,
