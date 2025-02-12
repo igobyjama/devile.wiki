@@ -1,6 +1,6 @@
-# Devile Default Population:
+** Devile Default Population: **
 
-* Specialities - oddities from other custom implementations *
+** * Specialities - oddities from other custom implementations **
 
 {{{
 "Role": 9,
