@@ -7,7 +7,8 @@ Diff 3, Role 9 - Hibernate breeder`
 ## Normal enemies
 Diff between 100 and 149
 
->             {
+>             
+{
               "Role": 0,
               "Difficulty": 100,
               "Enemy": 24,
