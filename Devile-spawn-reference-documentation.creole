@@ -1,6 +1,6 @@
-** Devile Default Population: **
+* Devile Default Population:
 
-** Specialities - oddities from other custom implementations **
+** Specialities - oddities from other custom implementations
 
 {{{
 "Role": 9,
@@ -20,7 +20,8 @@
 "Comment": "Baby for breeder spawns"
 }}}
 
-**** Normal enemies
+** Normal enemies
+
 Diff between 100 and 149
 
 {{{
