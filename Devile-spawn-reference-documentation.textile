@@ -1,8 +1,22 @@
 # Devile Default Population:
 
-## Specialities
-`Diff 0, Role 8 - Baby for breeder spawn
-Diff 3, Role 9 - Hibernate breeder`
+## Specialities - oddities from other custom implementations ##
+<code>
+              "Role": 9,
+              "Difficulty": 3,
+              "Enemy": 36,
+              "Cost": 10.0,
+              "Weight": 1.0,
+              "Comment": "breederHibernate"
+
+              "Role": 8,
+              "Difficulty": 0,
+              "Enemy": 38,
+              "Cost": 1.0,
+              "Weight": 1.0,
+              "Comment": "Baby for breeder spawns"
+
+</code>
 
 ## Normal enemies
 Diff between 100 and 149
