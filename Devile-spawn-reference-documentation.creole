@@ -58,7 +58,6 @@ Diff between 100 and 149
 // Example of creating DIFF 100 enemyGroup with 4 strikers and 2 shooter. Changing distribution value, will change the balance.
 
 {{{
-
         "Type": 0,
         "Difficulty": 100,
         "SpawnPlacementType": 0,
@@ -80,8 +79,6 @@ Diff between 100 and 149
         "internalEnabled": true,
         "persistentID": "easy_mix_4_2",
         "datablock": "EnemyGroup"
-    }
-
 }}}
 
 // DIFF 101 - Should be used to ensure giant spawns
@@ -98,7 +95,6 @@ Diff between 100 and 149
 // Example of creating DIFF 101 enemyGroup with 4 giants.
 
 {{{
-
         "Type": 0,
         "Difficulty": 101,
         "SpawnPlacementType": 0,
@@ -116,5 +112,4 @@ Diff between 100 and 149
         "internalEnabled": true,
         "persistentID": "normal_4x_giant",
         "datablock": "EnemyGroup"
-
 }}}
