@@ -43,7 +43,7 @@ Naming conventions:
 
 // Most usable ChainedPuzzleTypes by ID:
 {{{
-* 6 = Full team scan, usually used as 1st scan in alarm door.
+6 = Full team scan, usually used as 1st scan in alarm door.
 }}}
 // 
 
