@@ -59,7 +59,6 @@ Diff between 100 and 149
 
 {{{
 
-    {
         "Type": 0,
         "Difficulty": 100,
         "SpawnPlacementType": 0,
@@ -100,7 +99,6 @@ Diff between 100 and 149
 
 {{{
 
-    {
         "Type": 0,
         "Difficulty": 101,
         "SpawnPlacementType": 0,
@@ -118,6 +116,5 @@ Diff between 100 and 149
         "internalEnabled": true,
         "persistentID": "normal_4x_giant",
         "datablock": "EnemyGroup"
-    }
 
 }}}
