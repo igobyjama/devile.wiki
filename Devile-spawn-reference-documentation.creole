@@ -1,6 +1,15 @@
 DEVILE MOD Default population
 
 - Default population will be used in most Devile mod expeditions but there will be exceptions
+- Diff reservasions will be taken as following:
+  # Diff 0 - baby striker for breeder spawn
+  # Diff 3 - Hibernate breeder
+  # Diff 50 - Boss enemies (Tanks and Breeders for blood door)
+  # Diff 75 - Scouts
+  # Diff 100 - Basic enemies for spawn groups (striker, shooter, giant, chicken, hybdir, charger, BBC, shadows)
+  # Diff 150 - Mixed enemies (Striker - shadow mix for example)
+  # Diff 200 - Populations for Blood door groups
+  # Diff 250 - New customized enemies for spawn groups
 
 ** Specialities - oddities from other custom implementations (DEFAULTS)
 
