@@ -41,7 +41,10 @@ Naming conventions:
 		"Comment": "shadow, charger, flyer, bbc, bbc"
 }}}
 
-// 
+// Most usable ChainedPuzzleTypes by ID:
+{{{
+* 6 = Full team scan, usually used as 1st scan in alarm door.
+}}}
 // 
 
 
