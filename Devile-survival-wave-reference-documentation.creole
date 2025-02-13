@@ -6,17 +6,34 @@ Naming conventions:
 * Use keyword common for global usage
 * add a comment line which contains all enemies in SurvivalWavePopulation datablock
 
+// Example for common baseline wave for survival waves.
+
 {{{
 		"WaveRoleWeakling": 21,
 		"WaveRoleStandard": 13,
 		"WaveRoleSpecial": 11,
 		"WaveRoleMiniBoss": 16,
 		"WaveRoleBoss": 33,
-		"name": "Basic Wave",
+		"name": "Devile baseline population for survival waves",
 		"internalEnabled": true,
-		"persistentID": "base_devileCommonWavePopulation",
+		"persistentID": "baselineWave_DevileCommonWavePopulation",
 		"datablock": "SurvivalWavePopulation",
 		"Comment": "Shadow, Striker, shooter, giant, Hybrid"
+}}}
+
+// Example for level specified chargers + flyers mix
+
+{{{
+		"WaveRoleWeakling": 21,
+		"WaveRoleStandard": 30,
+		"WaveRoleSpecial": 42,
+		"WaveRoleMiniBoss": 39,
+		"WaveRoleBoss": 39,
+		"name":"ch1d1 chargers and flyers combination",
+		"internalEnabled": true,
+		"persistentID": "ch1d1_FlyingChargersWavePopulation",
+		"datablock": "SurvivalWavePopulation",
+		"Comment": "shadow, charger, flyer, bbc, bbc"
 }}}
 
 
