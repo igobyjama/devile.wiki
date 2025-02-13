@@ -6,7 +6,7 @@ Naming conventions:
 * Use keyword common for global usage
 * add a comment line which contains all enemies in SurvivalWavePopulation datablock
 
-`
+{{{
 		"WaveRoleWeakling": 21,
 		"WaveRoleStandard": 13,
 		"WaveRoleSpecial": 11,
@@ -17,6 +17,6 @@ Naming conventions:
 		"persistentID": "base_devileCommonWavePopulation",
 		"datablock": "SurvivalWavePopulation",
 		"Comment": "Shadow, Striker, shooter, giant, Hybrid"
-`
+}}}
 
 
