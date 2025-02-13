@@ -1,7 +1,7 @@
 This page explains enemy survival wave spawn and documents devile mod id reservations for survivalWavePopulation datablocks.
 
 SurvivalWavePopulation datablock defines which enemies will be spawned in Chained puzzle.
-ChainedPuzzle datablock will reference SurvivalWavePopulation by ID. 
+ChainedPuzzle datablock will reference SurvivalWavePopulation by ID and SurvivalWaveSettings datablock by ID.
 
 Naming conventions:
 * Name and ID must contain the level its designed for
