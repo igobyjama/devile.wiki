@@ -1,6 +1,9 @@
 DEVILE MOD Default population
 
-- Default population will be used in most Devile mod expeditions but there will be exceptions
+- Default population will be used in most Devile mod expeditions but there will be exceptions. 
+// enemyGroups references enemyPopulation datablocks through difficulty and role values.
+// levelLayout datablock references enemyGroup datablocks through difficulty and edits the spawn score value through multiplier * 10
+
 - Diff reservasions will be taken as following:
   # Diff 0 - baby striker for breeder spawn
   # Diff 3 - Hibernate breeder
