@@ -8,6 +8,8 @@ Naming conventions:
 * Name and ID must describe intended usage
 * Use keyword common for global usage
 * add a comment line which contains all enemies in SurvivalWavePopulation datablock
+* Create globally used commons scans into base PartialData directory (Silent scans or Normal full team scans). 
+* Create ChainedPuzzle datablocks into level specific directories.
 
 // Example for common baseline wave for survival waves.
 
@@ -39,7 +41,7 @@ Naming conventions:
 		"Comment": "shadow, charger, flyer, bbc, bbc"
 }}}
 
-// Create globally used commons scans into base PartialData directory (Silent scans or Normal full team scans). 
-// Create ChainedPuzzle datablocks into level specific directories.
+// 
+// 
 
 
