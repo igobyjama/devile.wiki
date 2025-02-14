@@ -6,8 +6,7 @@ DEVILE MOD Default population
 
 - Diff reservasions will be taken as following:
   # Diff 0 - baby striker for breeder spawn
-  # Diff 3 - Hibernate breeder
-  # Diff 50 - Boss enemies (Tanks and Breeders for blood door)
+  # Diff 50 - Boss enemies (Tanks and Breeders + custom bossess)
   # Diff 75 - Scouts
   # Diff 100 - Basic enemies for spawn groups (striker, shooter, giant, chicken, hybdir, charger, BBC, shadows)
   # Diff 150 - Mixed enemies (Striker - shadow mix for example)
